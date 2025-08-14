@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <EditText
+        android:id="@+id/bateria"
+        android:layout_width="121dp"
+        android:layout_height="44dp"
+        android:layout_marginTop="52dp"
+        android:layout_marginEnd="28dp"
+        android:ems="10"
+        android:inputType="text"
+        android:text="0%"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="89dp"
+        android:layout_height="24dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="72dp"
+        android:text="Nivel Bateria"
+        app:layout_constraintEnd_toStartOf="@+id/bateria"
+        app:layout_constraintHorizontal_bias="0.063"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btUsar"
+        android:layout_width="143dp"
+        android:layout_height="35dp"
+        android:layout_marginTop="44dp"
+        android:text="Usar"
+        app:layout_constraintEnd_toStartOf="@+id/usar"
+        app:layout_constraintHorizontal_bias="0.355"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btCarregar" />
+
+    <Button
+        android:id="@+id/btLigar"
+        android:layout_width="149dp"
+        android:layout_height="46dp"
+        android:layout_marginTop="96dp"
+        android:text="Ligar"
+        app:layout_constraintEnd_toStartOf="@+id/statusligado"
+        app:layout_constraintHorizontal_bias="0.292"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView" />
+
+    <Button
+        android:id="@+id/btCarregar"
+        android:layout_width="149dp"
+        android:layout_height="41dp"
+        android:layout_marginTop="56dp"
+        android:text="Carregar"
+        app:layout_constraintEnd_toStartOf="@+id/statusbateria"
+        app:layout_constraintHorizontal_bias="0.262"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btLigar" />
+
+    <EditText
+        android:id="@+id/statusligado"
+        android:layout_width="157dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="100dp"
+        android:layout_marginEnd="36dp"
+        android:ems="10"
+        android:inputType="text"
+        android:text="desligado"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/bateria" />
+
+    <EditText
+        android:id="@+id/statusbateria"
+        android:layout_width="173dp"
+        android:layout_height="41dp"
+        android:layout_marginTop="56dp"
+        android:layout_marginEnd="28dp"
+        android:ems="10"
+        android:inputType="text"
+        android:text="0%"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/statusligado" />
+
+    <EditText
+        android:id="@+id/usar"
+        android:layout_width="157dp"
+        android:layout_height="42dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginEnd="44dp"
+        android:ems="10"
+        android:inputType="text"
+        android:text="Nao Ultilizado"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/statusbateria" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
