@@ -22,4 +22,15 @@
         android:name="com.example.menubanco.ui.slideshow.SlideshowFragment"
         android:label="@string/menu_slideshow"
         tools:layout="@layout/fragment_slideshow" />
+
+    <fragment
+        android:id="@+id/nav_cadastro"
+        android:name="com.example.menubanco.ui.cadastros.CadastrosFragment"
+        android:label="@string/menu_Cadastro"
+        tools:layout="@layout/fragment_cadastros" />
+    <fragment
+        android:id="@+id/nav_cadastroPessoa"
+        android:name="com.example.menubanco.ui.cadastrosPessoa.CadastrPessoaFragment"
+        android:label="@string/menu_CadastroPessoa"
+        tools:layout="@layout/fragment_cadastr_pessoa" />
 </navigation>

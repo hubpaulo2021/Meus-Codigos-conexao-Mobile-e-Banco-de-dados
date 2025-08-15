@@ -58,6 +58,9 @@ public class Login extends AppCompatActivity {
                     }else{
                         new AlertDialog.Builder(Login.this).setMessage("Usuario ou Senha Incorretos").show();
                     }
+                    stmt.close();
+                    rs.close();
+                    con.close();
                 } catch (SQLException e) {
                     throw new RuntimeException(e);
                 }
